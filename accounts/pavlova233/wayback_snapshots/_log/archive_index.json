@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T18:04:50",
+  "last_updated": "2026-12-11T18:05:22",
   "html": {
     "https://web.archive.org/web/20260630143012if_/https://twitter.com/pavlova233/status/2071964526040498547": {
       "status": "done",
@@ -5404,59 +5404,67 @@
       "last_updated": "2026-10-11T18:55:46"
     },
     "https://pbs.twimg.com/profile_images/2109713455368601600/-GfshQl4_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017031431_twitter_com_pavlova233_status_2111294760568918444.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/1886358330643456000/hKW3io-x_normal.png": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017071103_twitter_com_pavlova233_status_2111354284214538389.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2106270092413878272/5eOAugRd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017092246_twitter_com_pavlova233_status_2111387434500186386.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2092548753412468736/rTsJYth1_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017161159_twitter_com_pavlova233_status_2111490416113836534.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2101332674531229696/DgK6Qagf_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020130715_twitter_com_pavlova233_status_2112531091412467757.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2112053036399112192/w4Gbwc4e_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261022145000_twitter_com_pavlova233_status_2113281723102642192.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023031115_twitter_com_pavlova233_status_2113468264605266347.json",
         "20261126051346_twitter_com_pavlova233_status_2125820285836476914.json",
         "20261126111922_twitter_com_pavlova233_status_2125912289861927214.json",
         "20261127084342_twitter_com_pavlova233_status_2126235502793933223.json",
         "20261127084658_twitter_com_pavlova233_status_2126236326903283931.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2100951079148249088/SynF4SKu_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261027091017_twitter_com_pavlova233_status_2115008172306149377.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:12"
     },
     "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261103140649_twitter_com_pavlova233_status_2117619510979235958.json",
         "20261104034000_twitter_com_pavlova233_status_2117824154674352253.json",
@@ -5483,93 +5491,110 @@
         "20261207235239_twitter_com_pavlova233_status_2130088129189335477.json",
         "20261208094258_twitter_com_pavlova233_status_2130236687800487977.json",
         "20261208160854_twitter_com_pavlova233_status_2130333809606607130.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:12"
     },
     "https://pbs.twimg.com/profile_images/2105197674832244736/PkwO5dmd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261104034000_twitter_com_pavlova233_status_2117824154674352253.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2118266312111857664/12OUjSzs_normal.png": {
-      "status": "unknown",
+      "status": "failed_all",
       "referenced_by": [
         "20261107060337_twitter_com_pavlova233_status_2118947461012332861.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:22",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261107060337if_/https://pbs.twimg.com/profile_images/2118266312111857664/12OUjSzs_normal.png",
+      "miss_count": 1
     },
     "https://pbs.twimg.com/profile_images/2106332196156190720/e3B0Vkud_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261117173756_twitter_com_pavlova233_status_2122746071474663479.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:12"
     },
     "https://pbs.twimg.com/profile_images/2095469609130528768/1SnxjZJP_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261118103939_twitter_com_pavlova233_status_2123003192996966716.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2125864318633967616/KOYdZ-Mq_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261126111922_twitter_com_pavlova233_status_2125912289861927214.json",
         "20261208160854_twitter_com_pavlova233_status_2130333809606607130.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2122268023830802432/1DqsTSpq_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127084342_twitter_com_pavlova233_status_2126235502793933223.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/1664431471799721984/TxNn-Xad_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127150801_twitter_com_pavlova233_status_2126332220520767895.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2121815193999290369/lHOlDDNg_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261128161836_twitter_com_pavlova233_status_2126712372400476192.json",
         "20261129010043_twitter_com_pavlova233_status_2126843767529582894.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/1637308290886672384/UWCqF1e2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261129010043_twitter_com_pavlova233_status_2126843767529582894.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/1798731988637224960/-4AgpWDj_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201051333_twitter_com_pavlova233_status_2127632169808073090.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2066369584224198656/N9WKr45P_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207141216_twitter_com_pavlova233_status_2129942069854797983.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2105519203910610944/nY96WXsu_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207235239_twitter_com_pavlova233_status_2130088129189335477.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207235239_twitter_com_pavlova233_status_2130088129189335477.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     },
     "https://pbs.twimg.com/profile_images/2124767767605964800/nXFQFLnR_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208094258_twitter_com_pavlova233_status_2130236687800487977.json"
-      ]
+      ],
+      "last_updated": "2026-12-11T18:05:13"
     }
   },
   "media": {
@@ -10334,7 +10359,7 @@
       "last_updated": "2026-12-11T18:04:02"
     },
     "20261017031431_twitter_com_pavlova233_status_2111294760568918444.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HUzTZH5a4AAKDB8.jpg",
@@ -10348,10 +10373,10 @@
           "https://pbs.twimg.com/profile_images/2109713455368601600/-GfshQl4_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261017071103_twitter_com_pavlova233_status_2111354284214538389.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10360,10 +10385,10 @@
           "https://pbs.twimg.com/profile_images/1886358330643456000/hKW3io-x_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261017092246_twitter_com_pavlova233_status_2111387434500186386.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10372,7 +10397,7 @@
           "https://pbs.twimg.com/profile_images/2106270092413878272/5eOAugRd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261017105106_twitter_com_pavlova233_status_2111409665309598146.json": {
       "status": "done",
@@ -10390,7 +10415,7 @@
       "last_updated": "2026-12-11T18:04:04"
     },
     "20261017161159_twitter_com_pavlova233_status_2111490416113836534.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HU1RTEYbsAAFLr0.jpg"
@@ -10401,10 +10426,10 @@
           "https://pbs.twimg.com/profile_images/2092548753412468736/rTsJYth1_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261020130715_twitter_com_pavlova233_status_2112531091412467757.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVE30wVbUAASGlC.jpg",
@@ -10416,10 +10441,10 @@
           "https://pbs.twimg.com/profile_images/2101332674531229696/DgK6Qagf_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261022145000_twitter_com_pavlova233_status_2113281723102642192.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -10430,10 +10455,10 @@
           "https://pbs.twimg.com/profile_images/2112053036399112192/w4Gbwc4e_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:49"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261023031115_twitter_com_pavlova233_status_2113468264605266347.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10442,7 +10467,7 @@
           "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261024150910_twitter_com_pavlova233_status_2114011322316898626.json": {
       "status": "done",
@@ -10485,7 +10510,7 @@
       "last_updated": "2026-12-11T18:04:02"
     },
     "20261027091017_twitter_com_pavlova233_status_2115008172306149377.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10494,10 +10519,10 @@
           "https://pbs.twimg.com/profile_images/2100951079148249088/SynF4SKu_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261103140649_twitter_com_pavlova233_status_2117619510979235958.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10505,10 +10530,10 @@
           "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261104034000_twitter_com_pavlova233_status_2117824154674352253.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWNjzoGbsAAsIAG.jpg"
@@ -10519,10 +10544,10 @@
           "https://pbs.twimg.com/profile_images/2105197674832244736/PkwO5dmd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261105102120_twitter_com_pavlova233_status_2118287542349168650.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWVMH8baYAAawv4.png",
@@ -10535,10 +10560,10 @@
           "https://pbs.twimg.com/profile_images/2006297830823215106/c2krAf_a_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261107060337_twitter_com_pavlova233_status_2118947461012332861.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWgBOIeasAA3EsA.jpg"
@@ -10549,10 +10574,10 @@
           "https://pbs.twimg.com/profile_images/2118266312111857664/12OUjSzs_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:22"
     },
     "20261111155005_twitter_com_pavlova233_status_2120544601010487657.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HW2wE8RbQAACti0.jpg",
@@ -10564,10 +10589,10 @@
           "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261117173756_twitter_com_pavlova233_status_2122746071474663479.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXV4KDwboAAHK2e.jpg"
@@ -10578,10 +10603,10 @@
           "https://pbs.twimg.com/profile_images/2106332196156190720/e3B0Vkud_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261118103939_twitter_com_pavlova233_status_2123003192996966716.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXZsJFqboAAOqDZ.jpg",
@@ -10595,10 +10620,10 @@
           "https://pbs.twimg.com/profile_images/2095469609130528768/1SnxjZJP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261118234005_twitter_com_pavlova233_status_2123199597778702757.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10607,10 +10632,10 @@
           "https://pbs.twimg.com/profile_images/2092098683156475904/Vxd4l4M__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261120162310_twitter_com_pavlova233_status_2123814417695637813.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXlNclkaAAIFyhv.jpg",
@@ -10623,10 +10648,10 @@
           "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:49"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261126051346_twitter_com_pavlova233_status_2125820285836476914.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYBp8H0acAAZmf-.jpg",
@@ -10638,10 +10663,10 @@
           "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261126052621_twitter_com_pavlova233_status_2125823452355719206.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10650,10 +10675,10 @@
           "https://pbs.twimg.com/profile_images/1995204955968557056/XnPwmQB3_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261126111922_twitter_com_pavlova233_status_2125912289861927214.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10663,10 +10688,10 @@
           "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261127084250_twitter_com_pavlova233_status_2126235286225179056.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYHnt7Xa8AI2FU7.jpg"
@@ -10676,10 +10701,10 @@
           "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261127084342_twitter_com_pavlova233_status_2126235502793933223.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10689,10 +10714,10 @@
           "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261127084658_twitter_com_pavlova233_status_2126236326903283931.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10701,10 +10726,10 @@
           "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261127150801_twitter_com_pavlova233_status_2126332220520767895.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10713,10 +10738,10 @@
           "https://pbs.twimg.com/profile_images/1664431471799721984/TxNn-Xad_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261128161836_twitter_com_pavlova233_status_2126712372400476192.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10725,10 +10750,10 @@
           "https://pbs.twimg.com/profile_images/2121815193999290369/lHOlDDNg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261129010043_twitter_com_pavlova233_status_2126843767529582894.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10738,10 +10763,10 @@
           "https://pbs.twimg.com/profile_images/2121815193999290369/lHOlDDNg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261130163332_twitter_com_pavlova233_status_2127440905946988776.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYX93rPbwAAH2Yk.jpg",
@@ -10753,10 +10778,10 @@
           "https://pbs.twimg.com/profile_images/1602322985750532101/74lzDoYy_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261201051333_twitter_com_pavlova233_status_2127632169808073090.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10765,10 +10790,10 @@
           "https://pbs.twimg.com/profile_images/1798731988637224960/-4AgpWDj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261207141216_twitter_com_pavlova233_status_2129942069854797983.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10777,10 +10802,10 @@
           "https://pbs.twimg.com/profile_images/2066369584224198656/N9WKr45P_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261207150700_twitter_com_pavlova233_status_2129955844033069288.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10789,10 +10814,10 @@
           "https://pbs.twimg.com/profile_images/2069377555753562112/cMuVF5Xm_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:12"
     },
     "20261207235239_twitter_com_pavlova233_status_2130088129189335477.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY85Atma8AA2nyh.jpg",
@@ -10806,10 +10831,10 @@
           "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261208094258_twitter_com_pavlova233_status_2130236687800487977.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10818,10 +10843,10 @@
           "https://pbs.twimg.com/profile_images/2124767767605964800/nXFQFLnR_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     },
     "20261208160854_twitter_com_pavlova233_status_2130333809606607130.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -10830,7 +10855,7 @@
           "https://pbs.twimg.com/profile_images/2125864318633967616/KOYdZ-Mq_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-11T18:04:48"
+      "last_updated": "2026-12-11T18:05:13"
     }
   }
 }
