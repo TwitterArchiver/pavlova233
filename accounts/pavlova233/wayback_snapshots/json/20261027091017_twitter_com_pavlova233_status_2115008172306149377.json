@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2115006185078477266",
+    "created_at": "2026-10-27T09:10:17.000Z",
+    "display_text_range": [
+      15,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:10:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115008172306149377"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1292644921095192577",
+          "start": 0,
+          "username": "Jam_esLiu4393"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115008172306149377",
+    "in_reply_to_user_id": "1292644921095192577",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115006185078477266",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jam_esLiu4393 可能是 Integrity 的问题 \n用网页版试试 (?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2115006185078477266",
+        "created_at": "2026-10-27T09:10:17.000Z",
+        "display_text_range": [
+          15,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115008172306149377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1292644921095192577",
+              "start": 0,
+              "username": "Jam_esLiu4393"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115008172306149377",
+        "in_reply_to_user_id": "1292644921095192577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115006185078477266",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jam_esLiu4393 可能是 Integrity 的问题 \n用网页版试试 (?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1292644921095192577",
+        "conversation_id": "2115006185078477266",
+        "created_at": "2026-10-27T09:02:24.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115006185078477266"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115006185078477266",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我为什么回复不了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "奇迹和魔法不是免费的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/LwoWVbcCZW"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115008172306149377",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101504156859318273/UnDt6tdb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 342,
+          "following_count": 401,
+          "like_count": 22980,
+          "listed_count": 3,
+          "media_count": 127,
+          "tweet_count": 684
+        },
+        "url": "https://t.co/LwoWVbcCZW",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-10T02:12:32.000Z",
+        "description": "来玩玩吧https://t.co/BqHtFmr5AZ\n不管各位的世界有没有昼夜的概念，总之祝你早上中午晚上好~",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liamc22",
+                "end": 27,
+                "expanded_url": "https://ngl.link/liamc22",
+                "start": 4,
+                "url": "https://t.co/BqHtFmr5AZ"
+              }
+            ]
+          }
+        },
+        "id": "1292644921095192577",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115006840572403750",
+        "name": "葉山",
+        "pinned_tweet_id": "2011067590966493584",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1292644921095192577/1763171646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100951079148249088/SynF4SKu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 702,
+          "like_count": 29502,
+          "listed_count": 2,
+          "media_count": 598,
+          "tweet_count": 3611
+        },
+        "url": "",
+        "username": "Jam_esLiu4393",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

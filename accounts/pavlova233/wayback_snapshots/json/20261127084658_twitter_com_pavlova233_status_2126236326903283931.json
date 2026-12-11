@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2125820285836476914",
+    "created_at": "2026-11-27T08:46:58.000Z",
+    "display_text_range": [
+      11,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:46:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126236326903283931"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1660604742987567104",
+          "start": 0,
+          "username": "soki_ruby"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126236326903283931",
+    "in_reply_to_user_id": "1660604742987567104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125840281081975202",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@soki_ruby 那没有 感觉模糊效果之类的细节还有不小差距 (懒得打磨x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2125820285836476914",
+        "created_at": "2026-11-27T08:46:58.000Z",
+        "display_text_range": [
+          11,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:46:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126236326903283931"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1660604742987567104",
+              "start": 0,
+              "username": "soki_ruby"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126236326903283931",
+        "in_reply_to_user_id": "1660604742987567104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125840281081975202",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@soki_ruby 那没有 感觉模糊效果之类的细节还有不小差距 (懒得打磨x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1660604742987567104",
+        "conversation_id": "2125820285836476914",
+        "created_at": "2026-11-26T06:33:13.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125840281081975202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1676119892230037509",
+              "start": 0,
+              "username": "pavlova233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125840281081975202",
+        "in_reply_to_user_id": "1676119892230037509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125820285836476914",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pavlova233 然后我的项目跑路了\n你做的比我好看😋👍"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126236326903283931",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 408,
+          "like_count": 26466,
+          "listed_count": 4,
+          "media_count": 133,
+          "tweet_count": 700
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-22T11:13:31.000Z",
+        "description": "看女声优 记录点废话/ VRC : 松坂_さとう （退游）\n个人博客 ⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "soki.moe",
+                "end": 23,
+                "expanded_url": "http://soki.moe",
+                "start": 0,
+                "url": "https://t.co/80KZgEk40A"
+              }
+            ]
+          }
+        },
+        "id": "1660604742987567104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126172537814159367",
+        "name": "Soki",
+        "pinned_tweet_id": "1965941325309817181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1660604742987567104/1757581023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978356534381072384/ad7is4i6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 89,
+          "like_count": 688,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 259
+        },
+        "url": "https://t.co/80KZgEk40A",
+        "username": "soki_ruby",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

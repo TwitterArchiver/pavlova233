@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2122734921529835869",
+    "created_at": "2026-11-17T17:37:56.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T18:37:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122746071474663479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1939124060090478592",
+          "start": 0,
+          "username": "KananosaK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122746071474663479",
+    "in_reply_to_user_id": "1939124060090478592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122734921529835869",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KananosaK 记住你。"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "Kananosa.",
+        "height": 1254,
+        "media_key": "3_2122734913577525248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXV4KDwboAAHK2e.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2122734921529835869",
+        "created_at": "2026-11-17T17:37:56.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:37:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122746071474663479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1939124060090478592",
+              "start": 0,
+              "username": "KananosaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122746071474663479",
+        "in_reply_to_user_id": "1939124060090478592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122734921529835869",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KananosaK 记住你。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122734913577525248"
+          ]
+        },
+        "author_id": "1939124060090478592",
+        "conversation_id": "2122734921529835869",
+        "created_at": "2026-11-17T16:53:38.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:53:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122734921529835869"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZRLQi9Q2Mx",
+              "end": 28,
+              "expanded_url": "https://x.com/KananosaK/status/2122734921529835869/photo/1",
+              "media_key": "3_2122734913577525248",
+              "start": 5,
+              "url": "https://t.co/ZRLQi9Q2Mx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122734921529835869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "Kananosa.",
+            "media_key": "3_2122734913577525248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "记住我。 https://t.co/ZRLQi9Q2Mx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2122746071474663479",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 404,
+          "like_count": 25119,
+          "listed_count": 4,
+          "media_count": 129,
+          "tweet_count": 688
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T00:49:44.000Z",
+        "description": "Kananosa On X!\nPronous me \"they/them\"",
+        "id": "1939124060090478592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122734921529835869",
+        "name": "Kananosa🌸",
+        "pinned_tweet_id": "2087015949207748808",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939124060090478592/1787498743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106332196156190720/e3B0Vkud_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 115,
+          "like_count": 439,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 356
+        },
+        "url": "",
+        "username": "KananosaK",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

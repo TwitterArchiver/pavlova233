@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111294753899995136"
+      ]
+    },
+    "author_id": "1676119892230037509",
+    "conversation_id": "2111292925284057509",
+    "created_at": "2026-10-17T03:14:31.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T04:14:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111294760568918444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2079151746782474241",
+          "start": 0,
+          "username": "applenekomoe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ddYeEGT14b",
+          "end": 43,
+          "expanded_url": "https://x.com/pavlova233/status/2111294760568918444/photo/1",
+          "media_key": "3_2111294753899995136",
+          "start": 20,
+          "url": "https://t.co/ddYeEGT14b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111294760568918444",
+    "in_reply_to_user_id": "2079151746782474241",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111294753899995136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111292925284057509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@applenekomoe 改不了 😭 https://t.co/ddYeEGT14b"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111294753899995136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzTZH5a4AAKDB8.jpg",
+        "width": 943
+      },
+      {
+        "height": 2520,
+        "media_key": "3_2111292877565526016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzRr6AbAAArD7q.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2520,
+        "media_key": "3_2111292891738103808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzRsuzbYAAD7cn.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2520,
+        "media_key": "3_2111292911623307264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzRt44bgAAvuWR.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111294753899995136"
+          ]
+        },
+        "author_id": "1676119892230037509",
+        "conversation_id": "2111292925284057509",
+        "created_at": "2026-10-17T03:14:31.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111294760568918444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2079151746782474241",
+              "start": 0,
+              "username": "applenekomoe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ddYeEGT14b",
+              "end": 43,
+              "expanded_url": "https://x.com/pavlova233/status/2111294760568918444/photo/1",
+              "media_key": "3_2111294753899995136",
+              "start": 20,
+              "url": "https://t.co/ddYeEGT14b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111294760568918444",
+        "in_reply_to_user_id": "2079151746782474241",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111294753899995136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111292925284057509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@applenekomoe 改不了 😭 https://t.co/ddYeEGT14b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111292877565526016",
+            "3_2111292891738103808",
+            "3_2111292911623307264"
+          ]
+        },
+        "author_id": "2079151746782474241",
+        "conversation_id": "2111292925284057509",
+        "created_at": "2026-10-17T03:07:13.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111292925284057509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lsaycZTcaq",
+              "end": 47,
+              "expanded_url": "https://x.com/applenekomoe/status/2111292925284057509/photo/1",
+              "media_key": "3_2111292877565526016",
+              "start": 24,
+              "url": "https://t.co/lsaycZTcaq"
+            },
+            {
+              "display_url": "pic.x.com/lsaycZTcaq",
+              "end": 47,
+              "expanded_url": "https://x.com/applenekomoe/status/2111292925284057509/photo/1",
+              "media_key": "3_2111292891738103808",
+              "start": 24,
+              "url": "https://t.co/lsaycZTcaq"
+            },
+            {
+              "display_url": "pic.x.com/lsaycZTcaq",
+              "end": 47,
+              "expanded_url": "https://x.com/applenekomoe/status/2111292925284057509/photo/1",
+              "media_key": "3_2111292911623307264",
+              "start": 24,
+              "url": "https://t.co/lsaycZTcaq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111292925284057509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111292877565526016"
+          },
+          {
+            "media_key": "3_2111292891738103808"
+          },
+          {
+            "media_key": "3_2111292911623307264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "把谷歌從背景運作允許拿掉後手機不熱了也不卡了… https://t.co/lsaycZTcaq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "自転車で天国に行こう。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQA1v"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111294760568918444",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101504156859318273/UnDt6tdb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 387,
+          "like_count": 21972,
+          "listed_count": 3,
+          "media_count": 126,
+          "tweet_count": 674
+        },
+        "url": "https://t.co/nvV9bmQA1v",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T10:32:06.000Z",
+        "description": "在虛空中試著創造星空✨ | 禁止未經許可私自練AI❌ | OSS自由開發者/貢獻者👩‍💻 | 前Material.Avalonia貢獻者⚙️ | 母語中文📖 | I speak ENG/RUS📖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "appleneko.moe",
+                "end": 23,
+                "expanded_url": "http://appleneko.moe",
+                "start": 0,
+                "url": "https://t.co/1AXXHgZjcb"
+              }
+            ]
+          }
+        },
+        "id": "2079151746782474241",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111292925284057509",
+        "name": "★笨蛋夜星★",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079151746782474241/1791061289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109713455368601600/-GfshQl4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 42,
+          "like_count": 1292,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 258
+        },
+        "url": "https://t.co/1AXXHgZjcb",
+        "username": "applenekomoe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

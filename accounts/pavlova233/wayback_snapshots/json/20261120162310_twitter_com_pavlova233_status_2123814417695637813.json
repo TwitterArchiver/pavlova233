@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123814170529497091",
+        "3_2123813852798386178",
+        "3_2123813852790116352"
+      ]
+    },
+    "author_id": "1676119892230037509",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10027232467",
+          "name": "Microsoft"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10026414931",
+          "name": "Microsoft - Surface"
+        }
+      }
+    ],
+    "conversation_id": "2123814417695637813",
+    "created_at": "2026-11-20T16:23:10.000Z",
+    "display_text_range": [
+      0,
+      168
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T17:23:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123814417695637813"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/17iEciBlKU",
+          "end": 192,
+          "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/video/1",
+          "media_key": "13_2123814170529497091",
+          "start": 169,
+          "url": "https://t.co/17iEciBlKU"
+        },
+        {
+          "display_url": "pic.x.com/17iEciBlKU",
+          "end": 192,
+          "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/photo/2",
+          "media_key": "3_2123813852798386178",
+          "start": 169,
+          "url": "https://t.co/17iEciBlKU"
+        },
+        {
+          "display_url": "pic.x.com/17iEciBlKU",
+          "end": 192,
+          "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/photo/3",
+          "media_key": "3_2123813852790116352",
+          "start": 169,
+          "url": "https://t.co/17iEciBlKU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123814417695637813",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2123814170529497091"
+      },
+      {
+        "media_key": "3_2123813852798386178"
+      },
+      {
+        "media_key": "3_2123813852790116352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Vibe 了个小工具 不知道是不是重复造轮子 或许可以改善一些屏幕的色差问题 (?) \n目前它支持对屏幕指定区域进行灰阶与 RGB 补偿 暂时只有 Windows 版本 \n做它最初目的是缓解自己的瑕疵屏 Surface Pro 8 放置一段时间后非纯黑白色背景的严重色差 最终效果貌似还不错 \n不得不提 MyGo 的开发效率真的很高 ) https://t.co/17iEciBlKU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30015,
+        "height": 1080,
+        "media_key": "13_2123814170529497091",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123814170529497091/img/N8xM17UpgU4-3YMP.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123814170529497091/pl/DOxy5wiyAAugfmL4.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123814170529497091/vid/avc1/640x360/UBlRmuUgefZvXj8b.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123814170529497091/vid/avc1/480x270/vtzCFsnflmBzgbVM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123814170529497091/vid/avc1/1280x720/NkmhBagGnsCfKgbH.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123814170529497091/vid/avc1/1920x1080/8a30zHSdnZANzt_i.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123813852798386178",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlNclkaAAIFyhv.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123813852790116352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlNclib0AAx3qB.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123814170529497091",
+            "3_2123813852798386178",
+            "3_2123813852790116352"
+          ]
+        },
+        "author_id": "1676119892230037509",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10026414931",
+              "name": "Microsoft - Surface"
+            }
+          }
+        ],
+        "conversation_id": "2123814417695637813",
+        "created_at": "2026-11-20T16:23:10.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:23:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123814417695637813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/17iEciBlKU",
+              "end": 192,
+              "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/video/1",
+              "media_key": "13_2123814170529497091",
+              "start": 169,
+              "url": "https://t.co/17iEciBlKU"
+            },
+            {
+              "display_url": "pic.x.com/17iEciBlKU",
+              "end": 192,
+              "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/photo/2",
+              "media_key": "3_2123813852798386178",
+              "start": 169,
+              "url": "https://t.co/17iEciBlKU"
+            },
+            {
+              "display_url": "pic.x.com/17iEciBlKU",
+              "end": 192,
+              "expanded_url": "https://x.com/pavlova233/status/2123814417695637813/photo/3",
+              "media_key": "3_2123813852790116352",
+              "start": 169,
+              "url": "https://t.co/17iEciBlKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123814417695637813",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123814170529497091"
+          },
+          {
+            "media_key": "3_2123813852798386178"
+          },
+          {
+            "media_key": "3_2123813852790116352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Vibe 了个小工具 不知道是不是重复造轮子 或许可以改善一些屏幕的色差问题 (?) \n目前它支持对屏幕指定区域进行灰阶与 RGB 补偿 暂时只有 Windows 版本 \n做它最初目的是缓解自己的瑕疵屏 Surface Pro 8 放置一段时间后非纯黑白色背景的严重色差 最终效果貌似还不错 \n不得不提 MyGo 的开发效率真的很高 ) https://t.co/17iEciBlKU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123814417695637813",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 406,
+          "like_count": 25551,
+          "listed_count": 4,
+          "media_count": 131,
+          "tweet_count": 690
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

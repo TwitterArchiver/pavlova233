@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2129846493381276004",
+    "created_at": "2026-12-07T15:07:00.000Z",
+    "display_text_range": [
+      16,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T16:07:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129955844033069288"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1388885035927834625",
+          "start": 0,
+          "username": "Triticale_eyyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129955844033069288",
+    "in_reply_to_user_id": "1388885035927834625",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129953074710270198",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Triticale_eyyy 对的对的 我这个就是因为带触控板才买的 \n但说到选中我感觉它的触控板用着真不舒服 至少 Windows 下没法像普通的笔记本触控板那样靠按住滑动选中 只能用单击锁定勉强选一部分 ("
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2129846493381276004",
+        "created_at": "2026-12-07T15:07:00.000Z",
+        "display_text_range": [
+          16,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:07:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129955844033069288"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1388885035927834625",
+              "start": 0,
+              "username": "Triticale_eyyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129955844033069288",
+        "in_reply_to_user_id": "1388885035927834625",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129953074710270198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Triticale_eyyy 对的对的 我这个就是因为带触控板才买的 \n但说到选中我感觉它的触控板用着真不舒服 至少 Windows 下没法像普通的笔记本触控板那样靠按住滑动选中 只能用单击锁定勉强选一部分 ("
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1388885035927834625",
+        "conversation_id": "2129846493381276004",
+        "created_at": "2026-12-07T14:56:00.000Z",
+        "display_text_range": [
+          12,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129953074710270198"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1676119892230037509",
+              "start": 0,
+              "username": "pavlova233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129953074710270198",
+        "in_reply_to_user_id": "1676119892230037509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129846493381276004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@pavlova233 好帅的东西\n但是感觉没有触摸板很难去考虑任何便携键盘（\n触控选中再用键盘打字太割裂了（x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2129955844033069288",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 404,
+          "like_count": 27536,
+          "listed_count": 5,
+          "media_count": 134,
+          "tweet_count": 713
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-02T15:56:28.000Z",
+        "description": "喵帕斯～\n我们所度过的每个平凡的日常，也许就是连续发生的奇迹。",
+        "id": "1388885035927834625",
+        "is_identity_verified": false,
+        "location": "Rhodes Island Pharmaceutical",
+        "most_recent_tweet_id": "2129954272079122862",
+        "name": "小黑麦",
+        "pinned_tweet_id": "2085768741250592982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1388885035927834625/1771507261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069377555753562112/cMuVF5Xm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 925,
+          "like_count": 42035,
+          "listed_count": 2,
+          "media_count": 456,
+          "tweet_count": 3114
+        },
+        "url": "",
+        "username": "Triticale_eyyy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

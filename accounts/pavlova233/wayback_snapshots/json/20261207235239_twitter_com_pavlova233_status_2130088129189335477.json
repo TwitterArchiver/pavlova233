@@ -1,0 +1,488 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2129984383851647100",
+    "created_at": "2026-12-07T23:52:39.000Z",
+    "display_text_range": [
+      24,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T00:52:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130088129189335477"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1560959425",
+          "start": 0,
+          "username": "RhenCloud_"
+        },
+        {
+          "end": 23,
+          "id": "2053360211948109826",
+          "start": 12,
+          "username": "axzameyzed"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130088129189335477",
+    "in_reply_to_user_id": "1560959425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129984383851647100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RhenCloud_ @axzameyzed 😍 好看好看 (合并是极好的哪像我这边一个页面一种风格) \n以及羡慕有 Claude 用"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 996,
+        "media_key": "3_2129983833173061632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY85Atma8AA2nyh.jpg",
+        "width": 1870
+      },
+      {
+        "height": 996,
+        "media_key": "3_2129984058147147776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY85NzsbEAA6Qxt.jpg",
+        "width": 1870
+      },
+      {
+        "height": 996,
+        "media_key": "3_2129984082587308032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY85POvaUAA8QQJ.jpg",
+        "width": 1870
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2129984383851647100",
+        "created_at": "2026-12-07T23:52:39.000Z",
+        "display_text_range": [
+          24,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T00:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130088129189335477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1560959425",
+              "start": 0,
+              "username": "RhenCloud_"
+            },
+            {
+              "end": 23,
+              "id": "2053360211948109826",
+              "start": 12,
+              "username": "axzameyzed"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130088129189335477",
+        "in_reply_to_user_id": "1560959425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129984383851647100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RhenCloud_ @axzameyzed 😍 好看好看 (合并是极好的哪像我这边一个页面一种风格) \n以及羡慕有 Claude 用"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129983833173061632",
+            "3_2129984058147147776",
+            "3_2129984082587308032"
+          ]
+        },
+        "author_id": "1560959425",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2129984383851647100",
+        "created_at": "2026-12-07T17:00:24.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:00:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129984383851647100"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 92,
+              "id": "2053360211948109826",
+              "start": 81,
+              "username": "axzameyzed"
+            }
+          ],
+          "urls": [
+            {
+              "description": "泠云（RhenCloud）的个人主页，分享技术、生活、兴趣。",
+              "display_url": "rhen.cloud",
+              "end": 23,
+              "expanded_url": "https://rhen.cloud",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2129984385734815744/CoBVldJK?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129984385734815744/CoBVldJK?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "泠云的幻想乡 · 趁世界还未重启之前 约一次爱恋",
+              "unwound_url": "https://rhen.cloud",
+              "url": "https://t.co/JwOlUPYQUY"
+            },
+            {
+              "display_url": "pic.x.com/Ot1Ueo81dM",
+              "end": 150,
+              "expanded_url": "https://x.com/RhenCloud_/status/2129984383851647100/photo/1",
+              "media_key": "3_2129983833173061632",
+              "start": 127,
+              "url": "https://t.co/Ot1Ueo81dM"
+            },
+            {
+              "display_url": "pic.x.com/Ot1Ueo81dM",
+              "end": 150,
+              "expanded_url": "https://x.com/RhenCloud_/status/2129984383851647100/photo/2",
+              "media_key": "3_2129984058147147776",
+              "start": 127,
+              "url": "https://t.co/Ot1Ueo81dM"
+            },
+            {
+              "display_url": "pic.x.com/Ot1Ueo81dM",
+              "end": 150,
+              "expanded_url": "https://x.com/RhenCloud_/status/2129984383851647100/photo/3",
+              "media_key": "3_2129984082587308032",
+              "start": 127,
+              "url": "https://t.co/Ot1Ueo81dM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129984383851647100",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129983833173061632"
+          },
+          {
+            "media_key": "3_2129984058147147776"
+          },
+          {
+            "media_key": "3_2129984082587308032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 358,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JwOlUPYQUY\n简单重构了一下个人主页，跟博客合并在一起了，你甚至还可以在这里视奸我的设备状态和 Discord 状态（）\n感谢 @axzameyzed 提供的 Claude 喵🥰，爽吃了大概一半周额的 Opus 5.5 https://t.co/Ot1Ueo81dM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130088129189335477",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 404,
+          "like_count": 27553,
+          "listed_count": 5,
+          "media_count": 134,
+          "tweet_count": 714
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-07-01T16:34:33.000Z",
+        "description": "🏳️‍⚧️MTF\n家长反对党\n曾经沧海难为水，除却巫山不是云\n@Trans_Helper 联合创始人 | @ElysolaOrg 联合创始人 | @SiiWayTeam 成员 | @TransCircleOrg 成员\n\n宝宝 @axzameyzed\n\n紧急情况请通过tg/邮箱联系",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 31,
+                "username": "Trans_Helper"
+              },
+              {
+                "end": 64,
+                "start": 53,
+                "username": "ElysolaOrg"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "SiiWayTeam"
+              },
+              {
+                "end": 105,
+                "start": 90,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "axzameyzed"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rhen.cloud",
+                "end": 23,
+                "expanded_url": "https://rhen.cloud",
+                "start": 0,
+                "url": "https://t.co/9WUSPofmNG"
+              }
+            ]
+          }
+        },
+        "id": "1560959425",
+        "is_identity_verified": false,
+        "location": "世界的尽头",
+        "most_recent_tweet_id": "2130066417685012827",
+        "name": "泠云",
+        "pinned_tweet_id": "2091956322589880421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560959425/1776926682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105519203910610944/nY96WXsu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 264,
+          "like_count": 10786,
+          "listed_count": 2,
+          "media_count": 55,
+          "tweet_count": 1514
+        },
+        "url": "https://t.co/9WUSPofmNG",
+        "username": "RhenCloud_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mxyzcdb_chatbot",
+                "end": 23,
+                "expanded_url": "https://t.me/mxyzcdb_chatbot",
+                "start": 0,
+                "url": "https://t.co/8ZdFS8B1o9"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130013706880987506",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1016,
+          "following_count": 253,
+          "like_count": 7206,
+          "listed_count": 1,
+          "media_count": 389,
+          "tweet_count": 2713
+        },
+        "url": "https://t.co/8ZdFS8B1o9",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

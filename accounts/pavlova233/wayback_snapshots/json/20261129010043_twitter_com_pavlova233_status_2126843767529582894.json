@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2126701714833310001",
+    "created_at": "2026-11-29T01:00:43.000Z",
+    "display_text_range": [
+      22,
+      166
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:00:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126843767529582894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1637308180110913536",
+          "start": 0,
+          "username": "Hakuin123"
+        },
+        {
+          "end": 21,
+          "id": "1755853048277331968",
+          "start": 11,
+          "username": "miaodeisu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126843767529582894",
+    "in_reply_to_user_id": "1637308180110913536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126726319979581599",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hakuin123 @miaodeisu 摸摸 我早些时候用 OpenCode Go 之类的 \n用量还行价格也就主流订阅的一半 可惜现在国模普遍不给力并且一部分模型降智有点严重 经济受限的情况下还是可以考虑一下 (? \n不过真零收入可能的确没啥好的办法 试过轮流蹬几个国内 Agent 的免费额度结果就是没上下文导致很多奇怪的问题"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2126701714833310001",
+        "created_at": "2026-11-29T01:00:43.000Z",
+        "display_text_range": [
+          22,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:00:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126843767529582894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1637308180110913536",
+              "start": 0,
+              "username": "Hakuin123"
+            },
+            {
+              "end": 21,
+              "id": "1755853048277331968",
+              "start": 11,
+              "username": "miaodeisu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126843767529582894",
+        "in_reply_to_user_id": "1637308180110913536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126726319979581599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hakuin123 @miaodeisu 摸摸 我早些时候用 OpenCode Go 之类的 \n用量还行价格也就主流订阅的一半 可惜现在国模普遍不给力并且一部分模型降智有点严重 经济受限的情况下还是可以考虑一下 (? \n不过真零收入可能的确没啥好的办法 试过轮流蹬几个国内 Agent 的免费额度结果就是没上下文导致很多奇怪的问题"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1637308180110913536",
+        "conversation_id": "2126701714833310001",
+        "created_at": "2026-11-28T17:14:02.000Z",
+        "display_text_range": [
+          23,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126726319979581599"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1676119892230037509",
+              "start": 0,
+              "username": "pavlova233"
+            },
+            {
+              "end": 22,
+              "id": "1755853048277331968",
+              "start": 12,
+              "username": "miaodeisu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126726319979581599",
+        "in_reply_to_user_id": "1676119892230037509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126712372400476192",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pavlova233 @miaodeisu 对于可预见的很长一段时间内收入为零的自己来说感觉还是太贵了（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126843767529582894",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 408,
+          "like_count": 26762,
+          "listed_count": 4,
+          "media_count": 133,
+          "tweet_count": 703
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-19T04:21:13.000Z",
+        "description": "“播种与期待之歌，亦是收获与欢愉之歌。”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hk256.dev",
+                "end": 23,
+                "expanded_url": "https://www.hk256.dev",
+                "start": 0,
+                "url": "https://t.co/TmH07JTRPJ"
+              }
+            ]
+          }
+        },
+        "id": "1637308180110913536",
+        "is_identity_verified": false,
+        "location": "北极星",
+        "most_recent_tweet_id": "2126726319979581599",
+        "name": "白隐Hakuin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637308180110913536/1782293756",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1637308290886672384/UWCqF1e2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 105,
+          "like_count": 3208,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 1048
+        },
+        "url": "https://t.co/TmH07JTRPJ",
+        "username": "Hakuin123",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-09T07:16:20.000Z",
+        "description": "(｡･ω･｡)不互fo｜默认不回除非泥很经常和我玩\n❌社交能力有限不闲聊非必要私信禁止｜误ban致歉\n@ice_cakiiiirkk只过熟人( ˙꒳˙ )つ)`꒳˙ )｜别打探任何现生相关\n請不要注意我的垃圾｜⬇️提问箱｜不蓝v互关",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 51,
+                "username": "ice_cakiiiirkk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/iceee_r_kkeca",
+                "end": 23,
+                "expanded_url": "https://ngl.link/iceee_r_kkeca",
+                "start": 0,
+                "url": "https://t.co/f2NVo3zv4Y"
+              }
+            ]
+          }
+        },
+        "id": "1755853048277331968",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2126763195167846538",
+        "name": "ドーナツホール",
+        "pinned_tweet_id": "2121640789499687390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755853048277331968/1794674438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121815193999290369/lHOlDDNg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 476,
+          "following_count": 180,
+          "like_count": 16212,
+          "listed_count": 0,
+          "media_count": 396,
+          "tweet_count": 11213
+        },
+        "url": "https://t.co/f2NVo3zv4Y",
+        "username": "miaodeisu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

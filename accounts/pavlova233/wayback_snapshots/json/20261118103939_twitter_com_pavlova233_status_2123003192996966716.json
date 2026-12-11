@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123003177746538496",
+        "3_2123003177930997760",
+        "3_2123003177759019008",
+        "3_2123003177712984064"
+      ]
+    },
+    "author_id": "1676119892230037509",
+    "conversation_id": "2123003192996966716",
+    "created_at": "2026-11-18T10:39:39.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:39:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123003192996966716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1955842741491179520",
+          "start": 0,
+          "username": "qoder_ai_ide"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5B7yMflhz4",
+          "end": 39,
+          "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/1",
+          "media_key": "3_2123003177746538496",
+          "start": 16,
+          "url": "https://t.co/5B7yMflhz4"
+        },
+        {
+          "display_url": "pic.x.com/5B7yMflhz4",
+          "end": 39,
+          "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/2",
+          "media_key": "3_2123003177930997760",
+          "start": 16,
+          "url": "https://t.co/5B7yMflhz4"
+        },
+        {
+          "display_url": "pic.x.com/5B7yMflhz4",
+          "end": 39,
+          "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/3",
+          "media_key": "3_2123003177759019008",
+          "start": 16,
+          "url": "https://t.co/5B7yMflhz4"
+        },
+        {
+          "display_url": "pic.x.com/5B7yMflhz4",
+          "end": 39,
+          "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/4",
+          "media_key": "3_2123003177712984064",
+          "start": 16,
+          "url": "https://t.co/5B7yMflhz4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123003192996966716",
+    "in_reply_to_user_id": "1955842741491179520",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2123003177746538496"
+      },
+      {
+        "media_key": "3_2123003177930997760"
+      },
+      {
+        "media_key": "3_2123003177759019008"
+      },
+      {
+        "media_key": "3_2123003177712984064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@qoder_ai_ide 😞 https://t.co/5B7yMflhz4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2123003177746538496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZsJFqboAAOqDZ.jpg",
+        "width": 1125
+      },
+      {
+        "height": 1125,
+        "media_key": "3_2123003177930997760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZsJGWaQAAn5of.jpg",
+        "width": 1125
+      },
+      {
+        "height": 1125,
+        "media_key": "3_2123003177759019008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZsJFtaEAAgJOc.jpg",
+        "width": 1125
+      },
+      {
+        "height": 1125,
+        "media_key": "3_2123003177712984064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZsJFiboAAdV4U.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123003177746538496",
+            "3_2123003177930997760",
+            "3_2123003177759019008",
+            "3_2123003177712984064"
+          ]
+        },
+        "author_id": "1676119892230037509",
+        "conversation_id": "2123003192996966716",
+        "created_at": "2026-11-18T10:39:39.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:39:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123003192996966716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1955842741491179520",
+              "start": 0,
+              "username": "qoder_ai_ide"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5B7yMflhz4",
+              "end": 39,
+              "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/1",
+              "media_key": "3_2123003177746538496",
+              "start": 16,
+              "url": "https://t.co/5B7yMflhz4"
+            },
+            {
+              "display_url": "pic.x.com/5B7yMflhz4",
+              "end": 39,
+              "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/2",
+              "media_key": "3_2123003177930997760",
+              "start": 16,
+              "url": "https://t.co/5B7yMflhz4"
+            },
+            {
+              "display_url": "pic.x.com/5B7yMflhz4",
+              "end": 39,
+              "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/3",
+              "media_key": "3_2123003177759019008",
+              "start": 16,
+              "url": "https://t.co/5B7yMflhz4"
+            },
+            {
+              "display_url": "pic.x.com/5B7yMflhz4",
+              "end": 39,
+              "expanded_url": "https://x.com/pavlova233/status/2123003192996966716/photo/4",
+              "media_key": "3_2123003177712984064",
+              "start": 16,
+              "url": "https://t.co/5B7yMflhz4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123003192996966716",
+        "in_reply_to_user_id": "1955842741491179520",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2123003177746538496"
+          },
+          {
+            "media_key": "3_2123003177930997760"
+          },
+          {
+            "media_key": "3_2123003177759019008"
+          },
+          {
+            "media_key": "3_2123003177712984064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@qoder_ai_ide 😞 https://t.co/5B7yMflhz4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123003192996966716",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 405,
+          "like_count": 25193,
+          "listed_count": 4,
+          "media_count": 130,
+          "tweet_count": 689
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T04:04:17.000Z",
+        "description": "Agentic Coding Platform for Real Software. Think deeper, build better.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "qoder.com",
+                "end": 23,
+                "expanded_url": "https://qoder.com/",
+                "start": 0,
+                "url": "https://t.co/4q5Lvfczlc"
+              }
+            ]
+          }
+        },
+        "id": "1955842741491179520",
+        "is_identity_verified": false,
+        "location": "Central Region, Singapore",
+        "most_recent_tweet_id": "2122899544488952071",
+        "name": "Qoder",
+        "pinned_tweet_id": "2122208676874436673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955842741491179520/1788427207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095469609130528768/1SnxjZJP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17092,
+          "following_count": 51,
+          "like_count": 171,
+          "listed_count": 144,
+          "media_count": 325,
+          "tweet_count": 843
+        },
+        "url": "https://t.co/4q5Lvfczlc",
+        "username": "qoder_ai_ide",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2127440905946988776",
+    "created_at": "2026-11-30T16:33:32.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:33:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127440905946988776"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/landiantech/st…",
+          "end": 170,
+          "expanded_url": "https://twitter.com/landiantech/status/2127385547161338252",
+          "start": 147,
+          "url": "https://t.co/eTYd9Cph5o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127440905946988776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127385547161338252",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "又一个时代的结束？\n之前我自己博客和其它平台的资源有不少只放 123 上，前段吃相有点难看但想着每月 10G 下载和不限速还在应该不算大问题，毕竟之前再怎么样也是国内少数免费容量大且不限速下载的盘。\n之后零成本的情况下似乎真没有往国内平台发大型资源的方式了。至于老东西就烂在上面吧，苦了后人。 https://t.co/eTYd9Cph5o"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1070,
+        "media_key": "3_2127385531944517632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX93rPbwAAH2Yk.jpg",
+        "width": 1828
+      },
+      {
+        "height": 1756,
+        "media_key": "3_2127385531990659074",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX93rab0AI9AXo.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2127440905946988776",
+        "created_at": "2026-11-30T16:33:32.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:33:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127440905946988776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/landiantech/st…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/landiantech/status/2127385547161338252",
+              "start": 147,
+              "url": "https://t.co/eTYd9Cph5o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127440905946988776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127385547161338252",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "又一个时代的结束？\n之前我自己博客和其它平台的资源有不少只放 123 上，前段吃相有点难看但想着每月 10G 下载和不限速还在应该不算大问题，毕竟之前再怎么样也是国内少数免费容量大且不限速下载的盘。\n之后零成本的情况下似乎真没有往国内平台发大型资源的方式了。至于老东西就烂在上面吧，苦了后人。 https://t.co/eTYd9Cph5o"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127385531944517632",
+            "3_2127385531990659074"
+          ]
+        },
+        "author_id": "1602320477347000325",
+        "conversation_id": "2127385547161338252",
+        "created_at": "2026-11-30T12:53:34.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:53:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127385547161338252"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "快讯"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbZM64AC9V",
+              "end": 166,
+              "expanded_url": "https://x.com/landiantech/status/2127385547161338252/photo/1",
+              "media_key": "3_2127385531944517632",
+              "start": 143,
+              "url": "https://t.co/XbZM64AC9V"
+            },
+            {
+              "display_url": "pic.x.com/XbZM64AC9V",
+              "end": 166,
+              "expanded_url": "https://x.com/landiantech/status/2127385547161338252/photo/2",
+              "media_key": "3_2127385531990659074",
+              "start": 143,
+              "url": "https://t.co/XbZM64AC9V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127385547161338252",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127385531944517632"
+          },
+          {
+            "media_key": "3_2127385531990659074"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 6872,
+          "like_count": 49,
+          "quote_count": 6,
+          "reply_count": 10,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "#快讯 123网盘免费用户不支持上传和下载文件，哪怕是自己网盘里保存的文件也不行。\n\n接蓝点网网友 番茄酱 分享的消息，123网盘突然调整免费用户使用政策，无法上传和下载任何文件。\n\n蓝点网登录123网盘测试后确认消息为真，即便是自己网盘里保存的文件也不能免费下载，上传则提示无流量。 https://t.co/XbZM64AC9V"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "「灯る日を、待っている」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/nvV9bmQ2bX"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2127440905946988776",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116524951750803456/V_FNtsuK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 408,
+          "like_count": 27060,
+          "listed_count": 5,
+          "media_count": 133,
+          "tweet_count": 704
+        },
+        "url": "https://t.co/nvV9bmQ2bX",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-12T15:12:39.000Z",
+        "description": "独立科技网站 - 蓝点网 / 感谢关注 | 科技、AI、安全、软件资讯",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "landian.news",
+                "end": 23,
+                "expanded_url": "https://www.landian.news/",
+                "start": 0,
+                "url": "https://t.co/AQRoCx3e7F"
+              }
+            ]
+          }
+        },
+        "id": "1602320477347000325",
+        "is_identity_verified": false,
+        "location": "土卫六",
+        "most_recent_tweet_id": "2127425657634447507",
+        "name": "蓝点网 (科技/AI/安全资讯)",
+        "pinned_tweet_id": "2119271038597116336",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1602322985750532101/74lzDoYy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38963,
+          "following_count": 870,
+          "like_count": 7415,
+          "listed_count": 297,
+          "media_count": 7449,
+          "tweet_count": 19639
+        },
+        "url": "https://t.co/AQRoCx3e7F",
+        "username": "landiantech",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

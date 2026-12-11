@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1676119892230037509",
+    "conversation_id": "2111409665309598146",
+    "created_at": "2026-10-17T16:11:59.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:11:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111490416113836534"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1416959432576184320",
+          "start": 0,
+          "username": "HoshinoStarry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111490416113836534",
+    "in_reply_to_user_id": "1416959432576184320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111433208810308045",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HoshinoStarry 竖版卡好诶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111433188342214656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1RTEYbsAAFLr0.jpg",
+        "width": 2023
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676119892230037509",
+        "conversation_id": "2111409665309598146",
+        "created_at": "2026-10-17T16:11:59.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:11:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111490416113836534"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1416959432576184320",
+              "start": 0,
+              "username": "HoshinoStarry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111490416113836534",
+        "in_reply_to_user_id": "1416959432576184320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111433208810308045",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HoshinoStarry 竖版卡好诶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111433188342214656"
+          ]
+        },
+        "author_id": "1416959432576184320",
+        "conversation_id": "2111409665309598146",
+        "created_at": "2026-10-17T12:24:40.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:24:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111433208810308045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1676119892230037509",
+              "start": 0,
+              "username": "pavlova233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qTkq3IuHS6",
+              "end": 38,
+              "expanded_url": "https://x.com/HoshinoStarry/status/2111433208810308045/photo/1",
+              "media_key": "3_2111433188342214656",
+              "start": 15,
+              "url": "https://t.co/qTkq3IuHS6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111433208810308045",
+        "in_reply_to_user_id": "1676119892230037509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111433188342214656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111409665309598146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pavlova233 对的 https://t.co/qTkq3IuHS6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-07-04T06:45:32.000Z",
+        "description": "Ikasama Life Game",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.nekro.top",
+                "end": 23,
+                "expanded_url": "https://blog.nekro.top/",
+                "start": 0,
+                "url": "https://t.co/LwoWVbdaPu"
+              }
+            ]
+          }
+        },
+        "id": "1676119892230037509",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111490416113836534",
+        "name": "Pavlova☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676119892230037509/1786881225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101504156859318273/UnDt6tdb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 331,
+          "following_count": 389,
+          "like_count": 22034,
+          "listed_count": 3,
+          "media_count": 126,
+          "tweet_count": 677
+        },
+        "url": "https://t.co/LwoWVbdaPu",
+        "username": "pavlova233",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-19T03:14:39.000Z",
+        "description": "当局者迷 旁观者清 / 音游苦手 / python是什么垃圾语言 / dotnet 享受者 / Alt. @HsnStyAlt",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "HsnStyAlt"
+              }
+            ]
+          }
+        },
+        "id": "1416959432576184320",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111436777357766666",
+        "name": "HoshinoStarry",
+        "pinned_tweet_id": "1894762099173363890",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1416959432576184320/1698894663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092548753412468736/rTsJYth1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 302,
+          "like_count": 12068,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 709
+        },
+        "url": "",
+        "username": "HoshinoStarry",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
